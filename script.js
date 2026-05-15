@@ -1,4 +1,4 @@
-let tempoRestante = 25 * 60; // 25 minutos em segundos
+let tempoRestante = 25 * 60; // 1 minuto em segundos
 let Intervalo = null;  // Variável para armazenar o intervalo
 atualizarDisplay(); // Atualiza o display inicialmente
 function atualizarDisplay() {
@@ -13,7 +13,8 @@ function iniciar() {
         if (tempoRestante <= 0) {
             clearInterval(Intervalo);
             Intervalo = null;
-            alert("Tempo esgotado! Hora de fazer uma pausa.");
+            new Audio('https://actions.google.com/sounds/v1/alarms/beep_short.ogg').play();
+            document.getElementById("resultado").innerText = "Tempo esgotado! Hora de fazer uma pausa. ☕";
             return;
         }
         tempoRestante--;

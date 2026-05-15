@@ -23,6 +23,7 @@ h1 {
     line-height: 1.6;
     padding: 15px;
     white-space: pre-line; /* para respeitar quebras de linha */
+    color: #1565c0;
 }
 
 /* ===== BOTÕES ===== */
@@ -65,4 +66,7 @@ body.dark-mode {
 
 body.dark-mode h1 {
     color: #90caf9;
+}
+body.dark-mode #resultado {
+    color: #90caf9; /* Azul claro para o modo escuro */
 }
