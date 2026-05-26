@@ -13,7 +13,7 @@ h1 {
     margin-bottom: 30px;
 }
 
-/* ===== RESULTADO ===== */
+/* ===== RESULTADO/DISPLAY ===== */
 #resultado {
     margin-top: 30px;
     max-width: 600px; /* caber melhor o texto */
@@ -25,12 +25,18 @@ h1 {
     white-space: pre-line; /* para respeitar quebras de linha */
     color: #1565c0;
 }
+#display {
+font-size: 4 rem; /*deixa o número destacado no celular*/
+font-weight: bold;
+margin-bottom: 35px;
+text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.05);
+}
 
 /* ===== BOTÕES ===== */
 button {
     display: inline-block;
     margin: 10px;
-    padding: 15px 25px;
+    padding: 12px 25px;
     font-size: 16px;
     background-color: #3498db; /* Azul forte */
     color: white;
@@ -38,12 +44,17 @@ button {
     border-radius: 50px;
     cursor: pointer;
     box-shadow: 0 4px 10px rgba(0,0,0,0.1);
-    transition: transform 0.2s;
+    transition: transform 0.2s, bacKground-color 0.3s;
 }
 
 button:hover {
     transform: scale(1.05);
     filter: brightness(1.1);
+}
+
+button:active {
+    transform: scale(0.95);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
 }
 /* ===== BOTÃO NOTURNO FLUTUANTE ===== */
 #btn-noturno {
@@ -65,7 +76,19 @@ body.dark-mode {
 }
 
 body.dark-mode h1 {
-    color: #90caf9;
+    color: #ffffff;
+}
+body.dark-mode button {
+    background-color: #202024;
+    color: #ffffff;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.4);
+}
+body.dark-mode button:hover {
+    background-color: #29292e;
+}
+body.dark-mode #display[style*="color: rgb(21, 101, 192)"], 
+body.dark-mode #display {
+    transition: color 0.3s ease;
 }
 body.dark-mode #resultado {
     color: #90caf9; /* Azul claro para o modo escuro */

@@ -27,7 +27,16 @@ function pausar() {
     alert("Cronômetro pausado. Clique em Iniciar para continuar.");
 }
 function toggleDarkMode() {
+    // liga e desliga o modo noturno
     document.body.classList.toggle("dark-mode");
+       // 2. Pega o botão lá no HTML pelo ID dele
+    let botao = document.getElementById("btn-noturno");   
+    // 3. Verifica se o body ESTÁ com o modo noturno ativado
+    if (document.body.classList.contains("dark-mode")) {
+        botao.innerText = "☀️"; //  o botão vira Sol
+    } else {
+        botao.innerText = "🌙"; // o botão vira Lua
+    } 
 }
 function resetar() {
     clearInterval(Intervalo);
